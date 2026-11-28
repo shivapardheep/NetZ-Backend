@@ -1,0 +1,32 @@
+LOCAL DEVELOPMENT ACCOUNTS — SYNTHETIC DATA ONLY
+Do not publish or commit this file.
+
+Platform owner
+Email: owner@netz.local
+Password: uZyVGw6udClTtxzDzWKO
+Role: super_admin · *
+
+Store manager
+Email: commerce@netz.local
+Password: eyHHtfCrYf__c1yuRSr_
+Role: commerce · *
+
+Venue manager
+Email: venue@netz.local
+Password: s4vYAwMR4qw6m4YW82w_
+Role: venue · b1
+
+Academy manager
+Email: academy@netz.local
+Password: Ata4-W1QkKiWhJlJTt4q
+Role: academy · b1
+
+Coach Maya
+Email: coach@netz.local
+Password: xBMDe7Q1rVPSu4HkKgEk
+Role: coach · b1
+
+Match official
+Email: umpire@netz.local
+Password: a7n55unWk4Li4FIW7asI
+Role: umpire · m1
